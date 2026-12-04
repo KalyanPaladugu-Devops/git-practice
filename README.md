@@ -4,4 +4,5 @@ Git practice
 - Pratice from kalyanchakravarthi
 - new message from kalyanpaladugu
 - update from kalyan-dev
--update from kalyanchakravarthi2
+- update from dev2
+- update from kalyanchakravarthi2
